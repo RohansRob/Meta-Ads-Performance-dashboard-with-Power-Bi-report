@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that analyses paid social campaign performance across **Instagram and Facebook**: reach, engagement, click-through, conversion and budget, broken down by platform, ad format, audience and time.
 
-![Dashboard preview](images/dashboard_overview.png)
+
 <!-- Add a full-page screenshot of the dashboard here -->
 
 ---
